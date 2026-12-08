@@ -2,7 +2,7 @@
 rm (list=ls())
 
 #set working directory
-setwd("~/WestCoastSpecies/west-coast-inverts")
+setwd()
 
 #load packages
 library(tidyverse)
