@@ -1,6 +1,5 @@
 "taxonKey","scientificName","phylum","class","order","family","genus","species","obs"
 "322X9","Cryptosula pallasiana (Moll, 1803)","Bryozoa","Gymnolaemata","Cheilostomatida","Cryptosulidae","Cryptosula","Cryptosula pallasiana",269
-"3256V","Ctenocalanus vanus Giesbrecht, 1888","Arthropoda","Copepoda","","Clausocalanidae","Ctenocalanus","Ctenocalanus vanus",64
 "328BK","Cubaris murina Brandt, 1833","Arthropoda","Malacostraca","Isopoda","Armadillidae","Cubaris","Cubaris murina",45
 "329KK","Cucumaria miniata (Brandt, 1835)","Echinodermata","Holothuroidea","Dendrochirotida","Cucumariidae","Cucumaria","Cucumaria miniata",43592
 "329L5","Cucumaria pallida Kirkendale & Lambert, 1995","Echinodermata","Holothuroidea","Dendrochirotida","Cucumariidae","Cucumaria","Cucumaria pallida",26
@@ -19,7 +18,6 @@
 "32NRK","Cyanoplax berryana (Eernisse, 1986)","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Cyanoplax","Cyanoplax berryana",49
 "32NRP","Cyanoplax dentiens (A. A. Gould, 1846)","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Cyanoplax","Cyanoplax dentiens",485
 "32NRS","Cyanoplax keepiana (S. S. Berry, 1948)","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Cyanoplax","Cyanoplax keepiana",351
-"32TC8","Cyclinella subquadrata (Hanley, 1845)","Mollusca","Bivalvia","Venerida","Veneridae","Cyclinella","Cyclinella subquadrata",26
 "32V9P","Cyclopecten catalinensis (Willett, 1931)","Mollusca","Bivalvia","Pectinida","Propeamussiidae","Cyclopecten","Cyclopecten catalinensis",25
 "32YRY","Cycloxanthops novemdentatus (Lockington, 1877)","Arthropoda","Malacostraca","Decapoda","Xanthidae","Cycloxanthops","Cycloxanthops novemdentatus",498
 "32ZTK","Cylichna attonsa P. P. Carpenter, 1864","Mollusca","Gastropoda","","Cylichnidae","Cylichna","Cylichna attonsa",98
@@ -161,11 +159,8 @@
 "3CVFL","Eupleura muriciformis (Broderip, 1833)","Mollusca","Gastropoda","Neogastropoda","Muricidae","Eupleura","Eupleura muriciformis",31
 "3CW7J","Euplokamis dunlapae Mills, 1987","Ctenophora","Tentaculata","Cydippida","Euplokamididae","Euplokamis","Euplokamis dunlapae",37
 "3CWXC","Eupolymnia heterobranchia (Johnson, 1901)","Annelida","Polychaeta","","Terebellidae","Eupolymnia","Eupolymnia heterobranchia",35
-"3D4RY","Euryhaliotrema perezponcei Garcia-Vargas, Fajer-Ávila & Lamothe-Argumedo, 2008","Platyhelminthes","Monogenea","Dactylogyridea","Ancyrocephalidae","Euryhaliotrema","Euryhaliotrema perezponcei",36
-"3D4SQ","Euryhaliotrematoides mehen Soler-Jiménez, García-Gasca & Fajer-Ávila, 2012","Platyhelminthes","Monogenea","Dactylogyridea","Ancyrocephalidae","Euryhaliotrema","Euryhaliotrema mehen",39
 "3D4VP","Eurylepta aurantiaca Heath & McGregor, 1912","Platyhelminthes","","Polycladida","Euryleptidae","Eurylepta","Eurylepta aurantiaca",35
 "3D4VT","Eurylepta californica Hyman, 1959","Platyhelminthes","","Polycladida","Euryleptidae","Eurylepta","Eurylepta californica",217
-"3D5RY","Eurypanopeus canalensis Abele & Kim, 1989","Arthropoda","Malacostraca","Decapoda","Panopeidae","Eurypanopeus","Eurypanopeus canalensis",36
 "3D8MS","Eusarsiella zostericola (Cushman, 1906)","Arthropoda","Ostracoda","Myodocopida","Sarsiellidae","Eusarsiella","Eusarsiella zostericola",312
 "3DDYN","Eutonina indicans (Romanes, 1876)","Cnidaria","Hydrozoa","Leptothecata","Eirenidae","Eutonina","Eutonina indicans",126
 "3DFB4","Euvola vogdesi (R. Arnold, 1906)","Mollusca","Bivalvia","Pectinida","Pectinidae","Euvola","Euvola vogdesi",31
@@ -189,7 +184,6 @@
 "3FK9C","Gemma gemma (Totten, 1834)","Mollusca","Bivalvia","Venerida","Veneridae","Gemma","Gemma gemma",888
 "3FLFM","Genitocotyle acirrus Park, 1937","Platyhelminthes","Trematoda","Plagiorchiida","Opecoelidae","Genitocotyle","Genitocotyle acirrus",40
 "3FPX2","Geograpsus lividus (H. Milne Edwards, 1837)","Arthropoda","Malacostraca","Decapoda","Grapsidae","Geograpsus","Geograpsus lividus",30
-"3FQ4Q","Geomackiea zephyrolata Mills, 1985","Cnidaria","Hydrozoa","Anthoathecata","Pandeidae","Geomackiea","Geomackiea zephyrolata",44
 "3FY8B","Geukensia demissa (Dillwyn, 1817)","Mollusca","Bivalvia","Mytilida","Mytilidae","Geukensia","Geukensia demissa",693
 "3G5FZ","Glans carpenteri (E. Lamy, 1922)","Mollusca","Bivalvia","","","Glans","Glans carpenteri",271
 "3G5GB","Glans subquadrata (P. P. Carpenter, 1864)","Mollusca","Bivalvia","","","Glans","Glans carpenteri",35
@@ -268,12 +262,8 @@
 "3MDSX","Homalopoma paucicostatum (Dall, 1871)","Mollusca","Gastropoda","Trochida","Colloniidae","Homalopoma","Homalopoma paucicostatum",82
 "3MDT2","Homalopoma radiatum (Dall, 1918)","Mollusca","Gastropoda","Trochida","Colloniidae","Homalopoma","Homalopoma radiatum",68
 "3MJJX","Hopkinsia rosacea MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Goniodorididae","Ceratodoris","Ceratodoris rosacea",59
-"3MPJX","Hormiphora cucumis (Mertens, 1833)","Ctenophora","Tentaculata","Cydippida","Cydippidae","Hormiphora","Hormiphora cucumis",38
 "3MVNH","Hyalella azteca (Saussure, 1858)","Arthropoda","Malacostraca","Amphipoda","Hyalellidae","Hyalella","Hyalella azteca",33
-"3N79X","Hydroides brachyacanthus Rioja, 1941","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides brachyacantha",41
-"3N79Y","Hydroides brachyacantha Rioja, 1941","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides brachyacantha",71
 "3N7B7","Hydroides gracilis (Bush, 1905)","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides gracilis",52
-"3N7D8","Hydroides recurvispina Rioja, 1941","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides recurvispina",27
 "3NFXJ","Hylocelis californica (Heath & McGregor, 1912)","Platyhelminthes","","Polycladida","Cryptocelididae","Hylocelis","Hylocelis californica",96
 "3NHYZ","Hymeniacidon perlevis (Montagu, 1814)","Porifera","Demospongiae","Suberitida","Halichondriidae","Hymeniacidon","Hymeniacidon perlevis",203
 "3P634","Hysteroconcha lupanaria (Lesson, 1831)","Mollusca","Bivalvia","Venerida","Veneridae","Hysteroconcha","Hysteroconcha lupanaria",106
@@ -283,7 +273,6 @@
 "3PHB5","Ilyocypris gibba (Ramdohr, 1808)","Arthropoda","Ostracoda","Podocopida","Ilyocyprididae","Ilyocypris","Ilyocypris gibba",296
 "3PSRS","Integripelta bilabiata (Hincks, 1884)","Bryozoa","Gymnolaemata","Cheilostomatida","Eurystomellidae","Integripelta","Integripelta bilabiata",708
 "3Q2KR","Irusella lamellifera (Conrad, 1837)","Mollusca","Bivalvia","Venerida","Veneridae","Irusella","Irusella lamellifera",92
-"3Q4P5","Ischnochiton muscarius (Reeve, 1847)","Mollusca","Polyplacophora","Chitonida","Ischnochitonidae","Ischnochiton","Ischnochiton muscarius",104
 "3Q6VH","Iselica fenestrata (P. P. Carpenter, 1864)","Mollusca","Gastropoda","","Amathinidae","Iselica","Iselica fenestrata",79
 "3Q6VP","Iselica ovoidea (A. A. Gould, 1853)","Mollusca","Gastropoda","","Amathinidae","Iselica","Iselica ovoidea",339
 "3Q7CJ","Ismaila belciki Ho, 1987","Arthropoda","Copepoda","","Splanchnotrophidae","Ismaila","Ismaila belciki",45
@@ -326,7 +315,6 @@
 "3SBTW","Lasaea subviridis Dall, 1899","Mollusca","Bivalvia","Venerida","Lasaeidae","Lasaea","Lasaea subviridis",101
 "3SM38","Latulambrus occidentalis (Dana, 1854)","Arthropoda","Malacostraca","Decapoda","Parthenopidae","Latulambrus","Latulambrus occidentalis",127
 "3SMPF","Lauria cylindracea (Da Costa, 1778)","Mollusca","Gastropoda","","Lauriidae","Lauria","Lauria cylindracea",44
-"3SYQ8","Leiolambrus punctatissimus (Owen, 1839)","Arthropoda","Malacostraca","Decapoda","Parthenopidae","Leiolambrus","Leiolambrus punctatissimus",27
 "3T2GR","Leiosolenus plumula (Hanley, 1843)","Mollusca","Bivalvia","Mytilida","Modiolidae","Leiosolenus","Leiosolenus plumula",132
 "3T3D5","Leitoscoloplos kerguelensis (McIntosh, 1885)","Annelida","Polychaeta","","Orbiniidae","Leitoscoloplos","Leitoscoloplos kerguelensis",33
 "3T3DL","Leitoscoloplos pugettensis (Pettibone, 1957)","Annelida","Polychaeta","","Orbiniidae","Leitoscoloplos","Leitoscoloplos pugettensis",160
@@ -528,10 +516,8 @@
 "45TJK","Natica chemnitzii L. Pfeiffer, 1840","Mollusca","Gastropoda","Littorinimorpha","Naticidae","Notocochlis","Notocochlis chemnitzii",26
 "45XQ2","Neaeromya rugifera (P. P. Carpenter, 1864)","Mollusca","Bivalvia","Venerida","Lasaeidae","Neaeromya","Neaeromya rugifera",29
 "4678Z","Nematostella vectensis Stephenson, 1935","Cnidaria","Anthozoa","Actiniaria","Edwardsiidae","Nematostella","Nematostella vectensis",39
-"46B3J","Neobenedenia melleni (MacCallum, 1927) Yamaguti, 1963","Platyhelminthes","Monogenea","Capsalidea","Capsalidae","Neobenedenia","Neobenedenia melleni",40
 "46B3S","Neobernaya spadicea (Swainson, 1823)","Mollusca","Gastropoda","Littorinimorpha","Cypraeidae","Neobernaya","Neobernaya spadicea",67618
 "46C5H","Neocalanus cristatus (Krøyer, 1848)","Arthropoda","Copepoda","","Calanidae","Neocalanus","Neocalanus cristatus",162
-"46C5J","Neocalanus flemingeri Miller, 1988","Arthropoda","Copepoda","","Calanidae","Neocalanus","Neocalanus flemingeri",26
 "46C5L","Neocalanus plumchrus (Marukawa, 1921)","Arthropoda","Copepoda","","Calanidae","Neocalanus","Neocalanus plumchrus",270
 "46KPG","Neolepton subtrigonum (P. P. Carpenter, 1857)","Mollusca","Bivalvia","Venerida","Neoleptonidae","Neolepton","Neolepton subtrigonum",83
 "46PYZ","Neopetrosia problematica (de Laubenfels, 1930)","Porifera","Demospongiae","Haplosclerida","Petrosiidae","Neopetrosia","Neopetrosia problematica",27
@@ -594,13 +580,11 @@
 "48SVP","Odostomia gravida A. A. Gould, 1853","Mollusca","Gastropoda","","Pyramidellidae","Odostomia","Odostomia gravida",32
 "48T2H","Odostomia nota Dall & Bartsch, 1909","Mollusca","Gastropoda","","Pyramidellidae","Odostomia","Odostomia nota",43
 "48T8H","Odostomia tenuisculpta P. P. Carpenter, 1864","Mollusca","Gastropoda","","Pyramidellidae","Odostomia","Odostomia tenuisculpta",49
-"4924B","Oithona atlantica Farran, 1908","Arthropoda","Copepoda","","Oithonidae","Oithona","Oithona atlantica",34
 "4924M","Oithona davisae Ferrari F.D. & Orsi, 1984","Arthropoda","Copepoda","","Oithonidae","Oithona","Oithona davisae",29
 "492BK","Okenia angelensis Lance, 1966","Mollusca","Gastropoda","Nudibranchia","Goniodorididae","Bermudella","Bermudella angelensis",32
 "492CX","Okenia plana Baba, 1960","Mollusca","Gastropoda","Nudibranchia","Goniodorididae","Ceratodoris","Ceratodoris plana",41
 "492D7","Okenia rosacea (MacFarland, 1905)","Mollusca","Gastropoda","Nudibranchia","Goniodorididae","Ceratodoris","Ceratodoris rosacea",44
 "493GY","Oldroydia percrassa (Dall, 1894)","Mollusca","Polyplacophora","Lepidopleurida","Protochitonidae","Oldroydia","Oldroydia percrassa",53
-"493KJ","Olea hansineensis Agersborg, 1923","Mollusca","Gastropoda","","Limapontiidae","Olea","Olea hansineensis",26
 "498DT","Oliva incrassata ([Lightfoot], 1786)","Mollusca","Gastropoda","Neogastropoda","Olividae","Oliva","Oliva incrassata",39
 "498HL","Oliva spicata (Röding, 1798)","Mollusca","Gastropoda","Neogastropoda","Olividae","Oliva","Oliva spicata",70
 "498JB","Oliva undatella Lamarck, 1811","Mollusca","Gastropoda","Neogastropoda","Olividae","Oliva","Oliva undatella",44
@@ -745,8 +729,6 @@
 "4LWK2","Porcellionides pruinosus (Brandt, 1833)","Arthropoda","Malacostraca","Isopoda","Porcellionidae","Porcellionides","Porcellionides pruinosus",63
 "4LWRX","Porella porifera (Hincks, 1884)","Bryozoa","Gymnolaemata","Cheilostomatida","Bryocryptellidae","Porella","Porella porifera",26
 "4LZFQ","Porpita porpita (Linnaeus, 1758)","Cnidaria","Hydrozoa","Anthoathecata","Porpitidae","Porpita","Porpita porpita",65
-"4M2KS","Portunus acuminatus (Stimpson, 1871)","Arthropoda","Malacostraca","Decapoda","Portunidae","Achelous","Achelous acuminatus",25
-"4M2KW","Portunus asper (A. Milne-Edwards, 1861)","Arthropoda","Malacostraca","Decapoda","Portunidae","Achelous","Achelous asper",59
 "4M2LJ","Portunus (Portunus) xantusii Stimpson, 1860","Arthropoda","Malacostraca","Decapoda","Portunidae","Achelous","Achelous xantusii",100
 "4M3GY","Potamocorbula amurensis (Schrenck, 1861)","Mollusca","Bivalvia","","Corbulidae","Potamocorbula","Potamocorbula amurensis",89
 "4M3HQ","Potamocypris smaragdina (Vavra, 1891)","Arthropoda","Ostracoda","Podocopida","Cyprididae","Potamocypris","Potamocypris smaragdina",46
@@ -757,8 +739,6 @@
 "4NCNL","Psammogorgia teres Verrill, 1868","Cnidaria","Octocorallia","Malacalcyonacea","Gorgoniidae","Psammogorgia","Psammogorgia teres",30
 "4NDB9","Psammotreta (Leporimetis) obesa (Deshayes, 1855)","Mollusca","Bivalvia","Cardiida","Tellinidae","Leporimetis","Leporimetis obesa",60
 "4NQDN","Pseudocadella nuculoides (Reeve, 1854)","Mollusca","Bivalvia","Cardiida","Tellinidae","Pseudocadella","Pseudocadella nuculoides",45
-"4NQJ6","Pseudocalanus mimus Frost, 1989","Arthropoda","Copepoda","","Clausocalanidae","Pseudocalanus","Pseudocalanus mimus",25
-"4NQJ9","Pseudocalanus newmani Frost, 1989","Arthropoda","Copepoda","","Clausocalanidae","Pseudocalanus","Pseudocalanus newmani",57
 "4NSWH","Pseudoceros luteus (Plehn, 1898)","Platyhelminthes","","Polycladida","Pseudocerotidae","Pseudoceros","Pseudoceros luteus",99
 "4NSWT","Pseudoceros mexicanus Hyman, 1953","Platyhelminthes","","Polycladida","Pseudocerotidae","Pseudoceros","Pseudoceros mexicanus",206
 "4NSWY","Pseudoceros montereyensis Hyman, 1953","Platyhelminthes","","Polycladida","Pseudocerotidae","Pseudoceros","Pseudoceros montereyensis",61
@@ -805,7 +785,6 @@
 "4QV3B","Pyromaia tuberculata (Lockington, 1877)","Arthropoda","Malacostraca","Decapoda","Inachoididae","Pyromaia","Pyromaia tuberculata",324
 "4QVDK","Pyrosoma atlanticum Péron, 1804","Chordata","Thaliacea","Pyrosomatida","Pyrosomatidae","Pyrosoma","Pyrosoma atlanticum",1912
 "4QY93","Pyura haustor (Stimpson, 1864)","Chordata","Ascidiacea","Stolidobranchia","Pyuridae","Pyura","Pyura haustor",123
-"4R8T8","Racovitzanus antarcticus Giesbrecht, 1902","Arthropoda","Copepoda","","Scolecitrichidae","Racovitzanus","Racovitzanus antarcticus",41
 "4R96N","Radimella aurita (Skogsberg, 1928)","Arthropoda","Ostracoda","Podocopida","Hemicytheridae","Radimella","Radimella aurita",304
 "4RC5K","Ramex californiensis Hartman, 1944","Annelida","Polychaeta","","Terebellidae","Ramex","Ramex californiensis",30
 "4RS8H","Renilla amethystina Verrill, 1864","Cnidaria","Octocorallia","Scleralcyonacea","Renillidae","Renilla","Renilla amethystina",67
@@ -959,7 +938,6 @@
 "564MK","Tharyx parvus Berkeley, 1929","Annelida","Polychaeta","","Cirratulidae","Tharyx","Tharyx parvus",63
 "565SR","Theba pisana (O. F. Müller, 1774)","Mollusca","Gastropoda","","Helicidae","Theba","Theba pisana",1550
 "5686L","Thelepus crispus Johnson, 1901","Annelida","Polychaeta","","Terebellidae","Thelepus","Thelepus crispus",50
-"56BG4","Themisto pacifica (Stebbing, 1888)","Arthropoda","Malacostraca","Amphipoda","Hyperiidae","Themisto","Themisto pacifica",34
 "56CH3","Theora lubrica A. A. Gould, 1861","Mollusca","Bivalvia","Cardiida","Semelidae","Theora","Theora lubrica",470
 "56FZ3","Thetys vagina Tilesius, 1802","Chordata","Thaliacea","Salpida","Salpidae","Thetys","Thetys vagina",971
 "56KB4","Thoracophelia dillonensis (Hartman, 1938)","Annelida","Polychaeta","","Opheliidae","Thoracophelia","Thoracophelia dillonensis",50
@@ -1059,7 +1037,6 @@
 "5W7XD","Asthenothaerus diegensis (Dall, 1915)","Mollusca","Bivalvia","","Thraciidae","Asthenothaerus","Asthenothaerus diegensis",27
 "5WKLQ","Binneya notabilis J. G. Cooper, 1863","Mollusca","Gastropoda","","Binneyidae","Binneya","Binneya notabilis",25
 "5WLLD","Boettgerilla pallens Simroth, 1912","Mollusca","Gastropoda","","Boettgerillidae","Boettgerilla","Boettgerilla pallens",44
-"5WRCJ","Branchiomma coheni Tovar-Hernandez & Knight-Jones, 2006","Annelida","Polychaeta","Sabellida","Sabellidae","Branchiomma","Branchiomma coheni",33
 "5WTBR","Cadlina sparsa (Odhner, 1922)","Mollusca","Gastropoda","Nudibranchia","Cadlinidae","Cadlina","Cadlina sparsa",639
 "5WVYZ","Callistochiton crassicostatus Pilsbry, 1893","Mollusca","Polyplacophora","Chitonida","Callistoplacidae","Callistochiton","Callistochiton crassicostatus",146
 "5WZB7","Cardisoma crassum Smith, 1870","Arthropoda","Malacostraca","Decapoda","Cardisomatidae","Cardisoma","Cardisoma crassum",108
@@ -1169,7 +1146,6 @@
 "684QB","Armandia brevis (Moore, 1906)","Annelida","Polychaeta","","Opheliidae","Armandia","Armandia brevis",83
 "686XW","Assiminea californica (Tryon, 1865)","Mollusca","Gastropoda","Littorinimorpha","Assimineidae","Angustassiminea","Angustassiminea californica",51
 "689LL","Austraeolis stearnsi (T. D. A. Cockerell, 1901)","Mollusca","Gastropoda","Nudibranchia","Facelinidae","Austraeolis","Austraeolis stearnsi",807
-"68JKN","Bianium plicitum (Linton, 1928) Stunkard, 1931","Platyhelminthes","Trematoda","Plagiorchiida","Lepocreadiidae","Bianium","Bianium plicitum",27
 "68JRR","Berghia stephanieae (Á. Valdés, 2005)","Mollusca","Gastropoda","Nudibranchia","Aeolidiidae","Berghia","Berghia stephanieae",25
 "68K5M","Beroe forskalii Milne Edwards, 1841","Ctenophora","Nuda","Beroida","Beroidae","Beroe","Beroe forskalii",25
 "68KM3","Binneya guadalupensis Pilsbry, 1927","Mollusca","Gastropoda","","Binneyidae","Binneya","Binneya guadalupensis",28
@@ -1312,7 +1288,6 @@
 "6KQJK","Goniopsis pulchra (Lockington, 1877)","Arthropoda","Malacostraca","Decapoda","Grapsidae","Goniopsis","Goniopsis pulchra",183
 "6KWH5","Hainotis sharonae (Willett, 1939)","Mollusca","Gastropoda","Littorinimorpha","Velutinidae","Hainotis","Hainotis sharonae",271
 "6KXQD","Halcampa crypta Siebert & Hand, 1974","Cnidaria","Anthozoa","Actiniaria","Halcampidae","Halcampa","Halcampa crypta",73
-"6KYPK","Haliotrematoides plectridium Kritsky & Mendoza-Franco in Kritsky, Yang & Sun, 2009","Platyhelminthes","Monogenea","Dactylogyridea","Ancyrocephalidae","Haliotrematoides","Haliotrematoides plectridium",33
 "6KZ52","Halistylus pupoideus (P. P. Carpenter, 1864)","Mollusca","Gastropoda","Trochida","Trochidae","Halistylus","Halistylus pupoideus",112
 "6KZ7N","Hallaxa chani Gosliner & G. C. Williams, 1975","Mollusca","Gastropoda","Nudibranchia","Actinocyclidae","Hallaxa","Hallaxa chani",426
 "6KZC2","Haliophasma geminatum Menzies & Barnard, 1959","Arthropoda","Malacostraca","Isopoda","Anthuridae","Haliophasma","Haliophasma geminatum",28
@@ -1331,7 +1306,6 @@
 "6LYV7","Holothuria (Thymiosycia) impatiens (Forsskål, 1775)","Echinodermata","Holothuroidea","Holothuriida","Holothuriidae","Holothuria","Holothuria impatiens",38
 "6LZ6D","Holothuria (Selenkothuria) lubrica Selenka, 1867","Echinodermata","Holothuroidea","Holothuriida","Holothuriidae","Holothuria","Holothuria lubrica",119
 "6M29Y","Henricia pumila Eernisse, Strathmann & Strathmann, 2010","Echinodermata","Asteroidea","Spinulosida","Echinasteridae","Henricia","Henricia pumila",2305
-"6M2XC","Heterobothrium ecuadori Meserve, 1938","Platyhelminthes","Monogenea","Mazocraeidea","Diclidophoridae","Heterobothrium","Heterobothrium ecuadori",67
 "6M3B9","Hespererato columbella (Menke, 1847)","Mollusca","Gastropoda","Littorinimorpha","Eratoidae","Archierato","Archierato columbella",133
 "6M4V4","Heteromastus filobranchus Berkeley & Berkeley, 1932","Annelida","Polychaeta","","Capitellidae","Heteromastus","Heteromastus filobranchus",79
 "6M8M6","Hippothoa hyalina (Linnaeus, 1767)","Bryozoa","Gymnolaemata","Cheilostomatida","Hippothoidae","Celleporella","Celleporella hyalina",41
@@ -1339,7 +1313,6 @@
 "6MDQ6","Hoploplana californica Hyman, 1953","Platyhelminthes","","Polycladida","Hoploplanidae","Hoploplana","Hoploplana californica",63
 "6MG8V","Humilaria kennerleyi (Reeve, 1863)","Mollusca","Bivalvia","Venerida","Veneridae","Humilaria","Humilaria kennerleyi",38
 "6MJMD","Hydroides elegans (Haswell, 1883) [nomen protectum]","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides elegans",82
-"6MJMY","Hydroides cruciger Mörch, 1863","Annelida","Polychaeta","Sabellida","Serpulidae","Hydroides","Hydroides crucigera",46
 "6MT22","Hypselodoris californiensis (Bergh, 1879)","Mollusca","Gastropoda","Nudibranchia","Chromodorididae","Felimare","Felimare californiensis",36
 "6MTCG","Idotea montereyensis (Maloney, 1933)","Arthropoda","Malacostraca","Isopoda","Idoteidae","Pentidotea","Pentidotea montereyensis",27
 "6MTFF","Idotea urotoma Stimpson, 1864","Arthropoda","Malacostraca","Isopoda","Idoteidae","Idotea","Idotea urotoma",410
@@ -1350,7 +1323,6 @@
 "6NFKL","Juga plicifera (I. Lea, 1838)","Mollusca","Gastropoda","","Semisulcospiridae","Juga","Juga plicifera",1212
 "6NJFV","Kellia suborbicularis (Montagu, 1803)","Mollusca","Bivalvia","Venerida","Lasaeidae","Kellia","Kellia suborbicularis",235
 "6NQKC","Kurtziella plumbea (Hinds, 1843)","Mollusca","Gastropoda","Neogastropoda","Mangeliidae","Kurtziella","Kurtziella plumbea",49
-"6NTL2","Laeonereis culveri (Webster, 1879)","Annelida","Polychaeta","Phyllodocida","Nereididae","Laeonereis","Laeonereis culveri",53
 "6NTZ9","Laila cockerelli MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Polyceridae","Limacia","Limacia cockerelli",69
 "6NXVS","Laqueus erythraeus Dall, 1920","Brachiopoda","Rhynchonellata","Terebratulida","Laqueidae","Laqueus","Laqueus erythraeus",137
 "6NXVT","Laqueus vancouveriensis Davidson, 1887","Brachiopoda","Rhynchonellata","Terebratulida","Laqueidae","Laqueus","Laqueus vancouveriensis",30
@@ -1393,7 +1365,6 @@
 "6QQK7","Macrarene cookeana (Dall, 1918)","Mollusca","Gastropoda","Trochida","Liotiidae","Macrarene","Macrarene cookeana",42
 "6QTJD","Magelona longicornis Johnson, 1901","Annelida","Polychaeta","","Magelonidae","Magelona","Magelona longicornis",38
 "6QWLB","Mazatlania fulgurata (R. A. Philippi, 1846)","Mollusca","Gastropoda","Neogastropoda","Columbellidae","Mazatlania","Mazatlania fulgurata",43
-"6QYSD","Melicertum octocostatum (M. Sars, 1835)","Cnidaria","Hydrozoa","Leptothecata","Melicertidae","Melicertum","Melicertum octocostatum",70
 "6R26F","Lumbricus terrestris Linnaeus, 1758","Annelida","Clitellata","Crassiclitellata","Lumbricidae","Lumbricus","Lumbricus terrestris",371
 "6R26H","Lumbricus rubellus Hoffmeister, 1843","Annelida","Clitellata","Crassiclitellata","Lumbricidae","Lumbricus","Lumbricus rubellus",50
 "6R839","Megalomma coloratum (Chamberlin, 1919)","Annelida","Polychaeta","Sabellida","Sabellidae","Acromegalomma","Acromegalomma coloratum",46
@@ -1427,7 +1398,6 @@
 "6TFZS","Oxychilus draparnaudi (H. Beck, 1837)","Mollusca","Gastropoda","","Oxychilidae","Oxychilus","Oxychilus draparnaudi",1173
 "6TGMG","Pachycerianthus fimbriatus McMurrich, 1910","Cnidaria","Anthozoa","Ceriantharia","Cerianthidae","Pachycerianthus","Pachycerianthus fimbriatus",51917
 "6TLMS","Pancolus californiensis Richardson, 1905","Arthropoda","Malacostraca","Tanaidacea","Tanaididae","Pancolus","Pancolus californiensis",41
-"6TMD6","Panopeus mirafloresensis Abele & Kim, 1989","Arthropoda","Malacostraca","Decapoda","Panopeidae","Acantholobulus","Acantholobulus mirafloresensis",42
 "6TPJG","Paranemertes peregrina Coe, 1901","Nemertea","Hoplonemertea","Monostilifera","Neesiidae","Paranemertes","Paranemertes peregrina",209
 "6TPW","Pohlia Rogalla & Amler, 2006","Mollusca","Rostroconchia","","","Pohlia","",163
 "6TVKL","Pectinaria californiensis Hartman, 1941","Annelida","Polychaeta","","Pectinariidae","Pectinaria","Pectinaria californiensis",277
@@ -1619,10 +1589,8 @@
 "7CGJ2","Tonicella lokii R. N. Clark, 1999","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Tonicella","Tonicella lokii",1783
 "7CGJ4","Tonicella lineata (W. Wood, 1814)","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Tonicella","Tonicella lineata",2928
 "7CGJM","Tonicella undocaerulea Sirenko, 1973","Mollusca","Polyplacophora","Chitonida","Tonicellidae","Tonicella","Tonicella undocaerulea",62
-"7CGMH","Tonicia forbesii P. P. Carpenter, 1857","Mollusca","Polyplacophora","Chitonida","Chitonidae","Tonicia","Tonicia forbesii",36
 "7CN47","Traskorchestia traskiana (Stimpson, 1857)","Arthropoda","Malacostraca","Amphipoda","Talitridae","Traskorchestia","Traskorchestia traskiana",727
 "7CPHW","Tresus nuttallii (Conrad, 1837)","Mollusca","Bivalvia","Venerida","Mactridae","Tresus","Tresus nuttallii",728
-"7CSJS","Trichydra pudica Wright, 1857","Cnidaria","Hydrozoa","Anthoathecata","Trichydridae","Trichydra","Trichydra pudica",43
 "7CSZV","Triopha maculata MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Polyceridae","Triopha","Triopha maculata",9701
 "7CYZJ","Turritella cooperi P. P. Carpenter, 1864","Mollusca","Gastropoda","","Turritellidae","Turritella","Turritella cooperi",253
 "7CZQS","Tylos punctatus Holmes & Gay, 1909","Arthropoda","Malacostraca","Isopoda","Tylidae","Tylos","Tylos punctatus",83
@@ -1696,7 +1664,6 @@
 "7NRSH","Candacia Dana, 1846","Arthropoda","Copepoda","","Candaciidae","Candacia","",35
 "7NRT8","Cantharus Röding, 1798","Mollusca","Gastropoda","Neogastropoda","Pisaniidae","Cantharus","",37
 "7NRTQ","Caprella Lamarck, 1801","Arthropoda","Malacostraca","Amphipoda","Caprellidae","Caprella","",103
-"7NS7V","Cepaea Held, 1838","Mollusca","Gastropoda","","Helicidae","Cepaea","",47
 "7NSCL","Cerithiopsis Forbes & Hanley, 1850","Mollusca","Gastropoda","","Cerithiopsidae","Cerithiopsis","",69
 "7NSGY","Chama Linnaeus, 1758","Mollusca","Bivalvia","Venerida","Chamidae","Chama","",34
 "7NSMV","Chione Megerle von Mühlfeld, 1811","Mollusca","Bivalvia","Venerida","Veneridae","Chione","",328
@@ -1729,7 +1696,6 @@
 "7NY67","Edotia Guérin-Méneville, 1843","Arthropoda","Malacostraca","Isopoda","Idoteidae","Edotia","",28
 "7NYBG","Elasmopus A. Costa, 1853","Arthropoda","Malacostraca","Amphipoda","Maeridae","Elasmopus","",38
 "7NYYB","Epitonium Röding, 1798","Mollusca","Gastropoda","","Epitoniidae","Epitonium","",108
-"7NYZZ","Ergasilus von Nordmann, 1832","Arthropoda","Copepoda","","Ergasilidae","Ergasilus","",51
 "7NZ8F","Eubranchus Forbes, 1838","Mollusca","Gastropoda","Nudibranchia","Eubranchidae","Eubranchus","",30
 "7NZD8","Eudendrium Ehrenberg, 1834","Cnidaria","Hydrozoa","Anthoathecata","Eudendriidae","Eudendrium","",28
 "7NZGD","Euglandina Crosse & P. Fischer, 1870","Mollusca","Gastropoda","","Spiraxidae","Euglandina","",48
@@ -1759,7 +1725,6 @@
 "7P77C","Lepidozona Pilsbry, 1892","Mollusca","Polyplacophora","Chitonida","Ischnochitonidae","Lepidozona","",157
 "7P7B2","Ischyrocerus Krøyer, 1838","Arthropoda","Malacostraca","Amphipoda","Ischyroceridae","Ischyrocerus","",28
 "7P7HW","Jassa Leach, 1814","Arthropoda","Malacostraca","Amphipoda","Ischyroceridae","Jassa","",26
-"7P7KS","Linisa Pilsbry, 1930","Mollusca","Gastropoda","","Polygyridae","Linisa","",47
 "7P7P2","Lirularia Dall, 1909","Mollusca","Gastropoda","Trochida","Trochidae","Lirularia","",30
 "7P7RD","Littorina A. Férussac, 1822","Mollusca","Gastropoda","Littorinimorpha","Littorinidae","Littorina","",588
 "7P7VX","Lottia J. E. Gray, 1833","Mollusca","Gastropoda","Nacellida","Lottiidae","Lottia","",1647
@@ -1893,7 +1858,6 @@
 "7R2BQ","Dendrodoris fulva (MacFarland, 1905)","Mollusca","Gastropoda","Nudibranchia","Dendrodorididae","Doriopsilla","Doriopsilla fulva",28
 "7R7VR","Epitonium bellastriatum (P. P. Carpenter, 1866)","Mollusca","Gastropoda","","Epitoniidae","Epitonium","Epitonium bellastriatum",58
 "7RB69","Exaesopus subturritus (P. P. Carpenter, 1864)","Mollusca","Gastropoda","Neogastropoda","Columbellidae","Exaesopus","Exaesopus subturritus",44
-"7RC7Q","Fissurella gemmata Menke, 1847","Mollusca","Gastropoda","Lepetellida","Fissurellidae","Fissurella","Fissurella gemmata",51
 "7RC7S","Fissurella microtrema G. B. Sowerby I, 1835","Mollusca","Gastropoda","Lepetellida","Fissurellidae","Fissurella","Fissurella microtrema",86
 "7RC7Z","Fissurella rubropicta Pilsbry, 1890","Mollusca","Gastropoda","Lepetellida","Fissurellidae","Fissurella","Fissurella rubropicta",66
 "7RC8B","Fissurella virescens G. B. Sowerby I, 1835","Mollusca","Gastropoda","Lepetellida","Fissurellidae","Fissurella","Fissurella virescens",79
@@ -1966,7 +1930,6 @@
 "7SD2R","Ocenebra interfossa Carpenter, 1864","Mollusca","Gastropoda","Neogastropoda","Muricidae","Paciocinebrina","Paciocinebrina interfossa",54
 "7SD2V","Ocenebra lurida (Middendorff, 1848)","Mollusca","Gastropoda","Neogastropoda","Muricidae","Paciocinebrina","Paciocinebrina lurida",27
 "7SD46","Ocinebrina lurida (Middendorff, 1848)","Mollusca","Gastropoda","Neogastropoda","Muricidae","Paciocinebrina","Paciocinebrina lurida",36
-"7SDRZ","Okutania anonycha (Pearcy & G. L. Voss, 1963)","Mollusca","Cephalopoda","Oegopsida","Gonatidae","Okutania","Okutania anonycha",120
 "7SH33","Olivella alectona (Duclos, 1835)","Mollusca","Gastropoda","Neogastropoda","Olividae","Callianax","Callianax alectona",32
 "7SH3X","Olivella baetica P. P. Carpenter, 1864","Mollusca","Gastropoda","Neogastropoda","Olividae","Callianax","Callianax alectona",76
 "7SH49","Olivella biplicata (G. B. Sowerby I, 1825)","Mollusca","Gastropoda","Neogastropoda","Olividae","Callianax","Callianax biplicata",200
@@ -2041,11 +2004,9 @@
 "7WGX2","Pinnixa littoralis Holmes, 1895","Arthropoda","Malacostraca","Decapoda","Pinnotheridae","Scleroplax","Scleroplax littoralis",37
 "7WGX6","Pinnixa occidentalis Rathbun, 1894","Arthropoda","Malacostraca","Decapoda","Pinnotheridae","Rathbunixa","Rathbunixa occidentalis",44
 "7WGXH","Pinnixa tubicola Holmes, 1895","Arthropoda","Malacostraca","Decapoda","Pinnotheridae","Scleroplax","Scleroplax tubicola",58
-"7WHW9","Haliotrematoides guttati (García-Vargas, Fajer-Ávila & Lamothe-Argumedo, 2008) Kritsky, Yang & Sun, 2009","Platyhelminthes","Monogenea","Dactylogyridea","Ancyrocephalidae","Haliotrematoides","Haliotrematoides guttati",35
 "7WLRT","Procambarus clarkii (Girard, 1852)","Arthropoda","Malacostraca","Decapoda","Cambaridae","Procambarus","Procambarus clarkii",4337
 "7WQLS","Iliacantha hancocki Rathbun, 1935","Arthropoda","Malacostraca","Decapoda","Leucosiidae","Persephona","Persephona subovata",40
 "7XC3Q","Mithrax armatus de Saussure, 1853","Arthropoda","Malacostraca","Decapoda","Mithracidae","Amphithrax","Amphithrax armatus",37
-"7Y45R","Persephona townsendi (Rathbun, 1894)","Arthropoda","Malacostraca","Decapoda","Leucosiidae","Persephona","Persephona orbicularis",44
 "7ZK34","Bulychevia enigmatica (Bousfield & Carlton, 1967)","Arthropoda","Malacostraca","Amphipoda","Talitridae","Bulychevia","Bulychevia enigmatica",53
 "84G8H","Anthopleura mariae Vassallo-Avalos, González-Muñoz, Acuña & Rivas, 2020","Cnidaria","Anthozoa","Actiniaria","Actiniidae","Anthopleura","Anthopleura mariae",471
 "84G8L","Cylista elegans (Dalyell, 1848)","Cnidaria","Anthozoa","Actiniaria","Sagartiidae","Cylista","Cylista elegans",30
@@ -2096,7 +2057,6 @@
 "84NKP","Eunice Cuvier, 1817","Annelida","Polychaeta","Eunicida","Eunicidae","Eunice","",58
 "84NLJ","Eupolymnia Verrill, 1900","Annelida","Polychaeta","","Terebellidae","Eupolymnia","",33
 "84NNF","Exogone Örsted, 1845","Annelida","Polychaeta","Phyllodocida","Syllidae","Exogone","",142
-"84NPK","Ficopomatus Southern, 1921","Annelida","Polychaeta","Sabellida","Serpulidae","Ficopomatus","",33
 "84NS6","Geodia Lamarck, 1815","Porifera","Demospongiae","Tetractinellida","Geodiidae","Geodia","",27
 "84NSX","Glycinde Müller, 1858","Annelida","Polychaeta","Phyllodocida","Goniadidae","Glycinde","",283
 "84NXF","Halichondria Fleming, 1828","Porifera","Demospongiae","Suberitida","Halichondriidae","Halichondria","",239
@@ -2221,14 +2181,12 @@
 "87FHL","Deontostoma Filipjev, 1916","Nematoda","Enoplea","Enoplida","Leptosomatidae","Deontostoma","",50
 "87FVF","Enoplus Dujardin, 1845","Nematoda","Enoplea","Enoplida","Enoplidae","Enoplus","",64
 "87G73","Glottidia Dall, 1870","Brachiopoda","Lingulata","Lingulida","Lingulidae","Glottidia","",27
-"87HTH","Neochromadora Micoletzky, 1924","Nematoda","Chromadorea","Chromadorida","Chromadoridae","Neochromadora","",38
 "87JX7","Physaloptera Rudolphi, 1819","Nematoda","Chromadorea","Rhabditida","Physalopteridae","Physaloptera","",31
 "87JY3","Pontonema Leidy, 1855","Nematoda","Enoplea","Enoplida","Oncholaimidae","Pontonema","",35
 "87KZQ","Theristus Bastian, 1865","Nematoda","Chromadorea","Monhysterida","Xyalidae","Theristus","",47
 "88Q8N","Emplectonema viride Stimpson, 1857","Nemertea","Hoplonemertea","Monostilifera","Emplectonematidae","Emplectonema","Emplectonema viride",123
 "88W2Z","Paracalanus parvus (Claus, 1863)","Arthropoda","Copepoda","","Paracalanidae","Paracalanus","Paracalanus parvus",44
 "89288","Pseudocella wieseri Hope, 1967","Nematoda","Enoplea","Enoplida","Leptosomatidae","Pseudocella","Pseudocella wieseri",25
-"894WY","Scolecithricella minor (Brady, 1883)","Arthropoda","Copepoda","","Scolecitrichidae","Scolecithricella","Scolecithricella minor",78
 "899CP","Thoracostoma microlobatum Allgén, 1947","Nematoda","Enoplea","Enoplida","Leptosomatidae","Thoracostoma","Thoracostoma microlobatum",26
 "8G6CC","Cynura cerambus Andrássy, 1973","Nematoda","Chromadorea","Plectida","Chronogastridae","Cynura","Cynura cerambus",29
 "8GBP6","Laqueus californicus (Koch, 1848)","Brachiopoda","Rhynchonellata","Terebratulida","Laqueidae","Laqueus","Laqueus erythraeus",26
@@ -2241,7 +2199,6 @@
 "8M8H","Abronica abronia (MacFarland, 1966)","Mollusca","Gastropoda","Nudibranchia","Abronicidae","Abronica","Abronica abronia",730
 "8MY7D","Haliophasma geminata Menzies & Barnard, 1959","Arthropoda","Malacostraca","Isopoda","Anthuridae","Haliophasma","Haliophasma geminatum",46
 "8P3X4","Ariolimax californicus J. G. Cooper, 1872","Mollusca","Gastropoda","","Ariolimacidae","Ariolimax","Ariolimax californicus",3654
-"8R66R","Ammonitella yatesii J. G. Cooper, 1869","Mollusca","Gastropoda","","Megomphicidae","Ammonitella","Ammonitella yatesii",31
 "8R7Y6","Truncatella stimpsonii Stearns, 1872","Mollusca","Gastropoda","Littorinimorpha","Truncatellidae","Truncatella","Truncatella californica",47
 "8R822","Eteone lighti Hartman, 1936","Annelida","Polychaeta","Phyllodocida","Phyllodocidae","Hypereteone","Hypereteone lighti",182
 "8SX2W","Macoma balthica (Linnaeus, 1758)","Mollusca","Bivalvia","Cardiida","Tellinidae","Macoma","Macoma balthica",187
@@ -2271,13 +2228,11 @@
 "8V963","Lebbeus lagunae (Schmitt, 1921)","Arthropoda","Malacostraca","Decapoda","Thoridae","Lebbeus","Lebbeus lagunae",28
 "8V9JB","Lysmata californica (Stimpson, 1866)","Arthropoda","Malacostraca","Decapoda","Lysmatidae","Lysmata","Lysmata californica",384
 "8VB7R","Valvata virens Tryon, 1863","Mollusca","Gastropoda","","Valvatidae","Valvata","Valvata virens",28
-"8VBLT","Ogyrides alphaerostris (Kingsley, 1880)","Arthropoda","Malacostraca","Decapoda","Ogyrididae","Ogyrides","Ogyrides alphaerostris",30
 "8VCHL","Spirontocaris lamellicornis (Dana, 1852)","Arthropoda","Malacostraca","Decapoda","Thoridae","Spirontocaris","Spirontocaris lamellicornis",42
 "8VCHX","Spirontocaris prionota (Stimpson, 1864)","Arthropoda","Malacostraca","Decapoda","Thoridae","Spirontocaris","Spirontocaris prionota",113
 "8VCJ5","Spirontocaris snyderi M. J. Rathbun, 1902","Arthropoda","Malacostraca","Decapoda","Thoridae","Spirontocaris","Spirontocaris snyderi",32
 "8VCLV","Syncaris pacifica (Holmes, 1895)","Arthropoda","Malacostraca","Decapoda","Atyidae","Syncaris","Syncaris pacifica",33
 "8VPZP","Atalodoris jannae (Millen, 1987)","Mollusca","Gastropoda","Nudibranchia","Onchidorididae","Atalodoris","Atalodoris jannae",160
-"8XHB","Acanthodoris atrogriseata O'Donoghue, 1927","Mollusca","Gastropoda","Nudibranchia","Acanthodorididae","Acanthodoris","Acanthodoris atrogriseata",63
 "8XHC","Acanthodoris brunnea MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Acanthodorididae","Acanthodoris","Acanthodoris brunnea",58
 "8XHH","Acanthodoris hudsoni MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Acanthodorididae","Acanthodoris","Acanthodoris hudsoni",357
 "8XHJ","Acanthodoris lutea MacFarland, 1925","Mollusca","Gastropoda","Nudibranchia","Acanthodorididae","Acanthodoris","Acanthodoris lutea",1382
@@ -2377,7 +2332,6 @@
 "B3Z7Q","Petrochirus californiensis Bouvier, 1895","Arthropoda","Malacostraca","Decapoda","Diogenidae","Petrochirus","Petrochirus californiensis",39
 "B3ZBM","Phimochirus californiensis (J. E. Benedict, 1892)","Arthropoda","Malacostraca","Decapoda","Paguridae","Phimochirus","Phimochirus californiensis",50
 "B3ZCX","Phyllolithodes papillosus Brandt, 1848","Arthropoda","Malacostraca","Decapoda","Lithodidae","Phyllolithodes","Phyllolithodes papillosus",112
-"B49XC","Clibanarius panamensis (Stimpson, 1859)","Arthropoda","Malacostraca","Decapoda","Diogenidae","Clibanarius","Clibanarius lineatus",28
 "B49YC","Lopholithodes mandtii Brandt, 1848","Arthropoda","Malacostraca","Decapoda","Lithodidae","Lopholithodes","Lopholithodes mandtii",155
 "B4N6T","Caesia fossata (A. A. Gould, 1850)","Mollusca","Gastropoda","Neogastropoda","Nassariidae","Caesia","Caesia fossata",1046
 "B6GWV","Gigahomalopoma carpenteri (Pilsbry, 1889)","Mollusca","Gastropoda","Trochida","Colloniidae","Gigahomalopoma","Gigahomalopoma carpenteri",41
@@ -2396,7 +2350,6 @@
 "B86QW","Petrolisthes cinctipes (J. W. Randall, 1840)","Arthropoda","Malacostraca","Decapoda","Porcellanidae","Petrolisthes","Petrolisthes cinctipes",1353
 "B86R5","Petrolisthes eriomerus Stimpson, 1871","Arthropoda","Malacostraca","Decapoda","Porcellanidae","Petrolisthes","Petrolisthes eriomerus",505
 "B86RR","Petrolisthes manimaculis Glassell, 1945","Arthropoda","Malacostraca","Decapoda","Porcellanidae","Petrolisthes","Petrolisthes manimaculis",479
-"B86S5","Petrolisthes robsonae Glassell, 1945","Arthropoda","Malacostraca","Decapoda","Porcellanidae","Petrolisthes","Petrolisthes robsonae",43
 "B872K","Porcellana cancrisocialis Glassell, 1936","Arthropoda","Malacostraca","Decapoda","Porcellanidae","Porcellana","Porcellana cancrisocialis",29
 "B8VRJ","Terebratulina unguicula (Carpenter, 1865)","Brachiopoda","Rhynchonellata","Terebratulida","Cancellothyrididae","Terebratulina","Terebratulina unguicula",103
 "B8XYL","Eucypris Vavra, 1891","Arthropoda","Ostracoda","Podocopida","Cyprididae","Eucypris","",362
@@ -2548,7 +2501,6 @@
 "G237","Arabella iricolor (Montagu, 1804)","Annelida","Polychaeta","Eunicida","Oenonidae","Arabella","Arabella iricolor",51
 "G23V","Arabella semimaculata (Moore, 1911)","Annelida","Polychaeta","Eunicida","Oenonidae","Arabella","Arabella semimaculata",100
 "G5TW","Araphura breviaria Dojiri & Sieg, 1997","Arthropoda","Malacostraca","Tanaidacea","Tanaellidae","Araphura","Araphura breviaria",29
-"G66B","Aratus pisonii (H. Milne Edwards, 1837)","Arthropoda","Malacostraca","Decapoda","Sesarmidae","Aratus","Aratus pisonii",44
 "G6C3","Arbacia incisa (A. Agassiz, 1863)","Echinodermata","Echinoidea","Arbacioida","Arbaciidae","Arbacia","Arbacia stellata",34
 "G6CB","Arbacia stellata (Blainville, 1825; Gmelin, 1791)","Echinodermata","Echinoidea","Arbacioida","Arbaciidae","Arbacia","Arbacia stellata",2568
 "G73Y","Arca pacifica (G. B. Sowerby I, 1833)","Mollusca","Bivalvia","Arcida","Arcidae","Arca","Arca pacifica",31
@@ -2620,7 +2572,6 @@
 "L2494","Euphylax robustus A. Milne-Edwards, 1874 in Fischer, de Folin & Périer, 1872-1876","Arthropoda","Malacostraca","Decapoda","Portunidae","Euphylax","Euphylax robustus",52
 "L29VY","Lepidozona cooperi (P. P. Carpenter, 1879)","Mollusca","Polyplacophora","Chitonida","Ischnochitonidae","Lepidozona","Lepidozona cooperi",897
 "L2D6R","Megathura crenulata (G. B. Sowerby I, 1825)","Mollusca","Gastropoda","Lepetellida","Fissurellidae","Megathura","Megathura crenulata",71541
-"L2GGV","Panopeus chilensis H. Milne Edwards & Lucas, 1843","Arthropoda","Malacostraca","Decapoda","Panopeidae","Panopeus","Panopeus chilensis",25
 "L2VZN","Urtibrina rimicola Sanamyan, Sanamyan, McDaniel, Kukhlevskiy & Bocharova, 2025","Cnidaria","Anthozoa","Actiniaria","Tealidae","Urtibrina","Urtibrina rimicola",858
 "L2VZR","Urtibrina clandestina (Sanamyan N., Sanamyan K. & McDaniel, 2013)","Cnidaria","Anthozoa","Actiniaria","Tealidae","Urtibrina","Urtibrina clandestina",347
 "L65BT","Adula (Botula) falcata (A. A. Gould, 1851)","Mollusca","Bivalvia","Mytilida","Mytilidae","Adula","Adula gruneri",37
@@ -2649,7 +2600,6 @@
 "MM57S","Bakerilymnaea bulimoides (Lea, 1841)","Mollusca","Gastropoda","","Lymnaeidae","Galba","Galba bulimoides",32
 "MMG2","Bostrycapulus aculeatus (Gmelin, 1791)","Mollusca","Gastropoda","Littorinimorpha","Calyptraeidae","Bostrycapulus","Bostrycapulus aculeatus",47
 "MMNTP","Balanus Costa, 1778","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Balanus","",254
-"MMNX2","Balanus eburneus Gould, 1841","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Amphibalanus","Amphibalanus eburneus",38
 "MMNXQ","Balanus trigonus Darwin, 1854","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Balanus","Balanus trigonus",71
 "MMP2L","Megabalanus Hoek, 1913","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Megabalanus","",28
 "MMP36","Balanus tintinnabulum californicus Pilsbry, 1916","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Megabalanus","Megabalanus californicus",28
@@ -2694,8 +2644,6 @@
 "NYK2Q","Havelockia benti (Deichmann, 1937)","Echinodermata","Holothuroidea","Dendrochirotida","Phyllophoridae","Thyone","Thyone benti",33
 "NYSQ","Busycotypus canaliculatus (Linnaeus, 1758)","Mollusca","Gastropoda","Neogastropoda","Busyconidae","Busycotypus","Busycotypus canaliculatus",167
 "NZKG","Byblis millsi Dickinson, 1983","Arthropoda","Malacostraca","Amphipoda","Ampeliscidae","Byblis","Byblis millsi",34
-"P2DH8","Euraphia eastropacensis Laguna, 1987","Arthropoda","Thecostraca","Balanomorpha","Chthamalidae","Microeuraphia","Microeuraphia eastropacensis",29
-"P3T63","Fistulobalanus suturaltus (Henry, 1973)","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Fistulobalanus","Fistulobalanus suturaltus",29
 "P58J5","Hesperibalanus hesperius laevidomus (Pilsbry, 1916)","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Solidobalanus","Solidobalanus hesperius",36
 "P7BP","Cadlina flavomaculata MacFarland, 1905","Mollusca","Gastropoda","Nudibranchia","Cadlinidae","Cadlina","Cadlina flavomaculata",1786
 "P7BY","Cadlina limbaughorum Lance, 1962","Mollusca","Gastropoda","Nudibranchia","Cadlinidae","Cadlina","Cadlina limbaughorum",571
@@ -2714,7 +2662,6 @@
 "PCTC2","Helminthoglypta allyniana (S. S. Berry, 1920)","Mollusca","Gastropoda","","Xanthonychidae","Helminthoglypta","Helminthoglypta cypreophila",38
 "PD7F5","Helobdella stagnalis (Linnaeus, 1758)","Annelida","Clitellata","Rhynchobdellida","Glossiphoniidae","Helobdella","Helobdella stagnalis",32
 "PFMH","Calanus marshallae Frost, 1974","Arthropoda","Copepoda","","Calanidae","Calanus","Calanus marshallae",82
-"PFQV","Calappa convexa de Saussure, 1853","Arthropoda","Malacostraca","Decapoda","Calappidae","Calappa","Calappa convexa",39
 "PHM8","Calcigorgia japonica Dautova, 2007","Cnidaria","Octocorallia","Malacalcyonacea","Acanthogorgiidae","Calcigorgia","Calcigorgia japonica",80
 "PJTPQ","Hamatoscalpellum californicum (Pilsbry, 1907)","Arthropoda","Thecostraca","Scalpellomorpha","Scalpellidae","Hamatoscalpellum","Hamatoscalpellum californicum",44
 "PK5L","Californiconus californicus (Reeve, 1844)","Mollusca","Gastropoda","Neogastropoda","Conidae","Californiconus","Californiconus californicus",3152
@@ -2806,10 +2753,6 @@
 "SYLV","Cerithideopsis californica (Haldeman, 1840)","Mollusca","Gastropoda","","Potamididae","Cerithideopsis","Cerithideopsis californica",2161
 "SYQ6","Cerithiopsidella cosmia (Bartsch, 1907)","Mollusca","Gastropoda","","Cerithiopsidae","Cerithiopsidella","Cerithiopsidella cosmia",46
 "SYSQ","Cerithiopsis carpenteri Bartsch, 1911","Mollusca","Gastropoda","","Cerithiopsidae","Cerithiopsis","Cerithiopsis carpenteri",52
-"SZ2PS","Squilla hancocki Schmitt, 1940","Arthropoda","Malacostraca","Stomatopoda","Squillidae","Squilla","Squilla hancocki",32
-"SZ2TV","Squilla mantoidea Bigelow, 1893","Arthropoda","Malacostraca","Stomatopoda","Squillidae","Squilla","Squilla mantoidea",59
-"SZ2X3","Squilla panamensis Bigelow, 1891","Arthropoda","Malacostraca","Stomatopoda","Squillidae","Squilla","Squilla panamensis",32
-"SZ2X7","Squilla parva Bigelow, 1891","Arthropoda","Malacostraca","Stomatopoda","Squillidae","Michalisquilla","Michalisquilla parva",36
 "SZDZ","Cerithium stercusmuscarum Valenciennes, 1832","Mollusca","Gastropoda","","Cerithiidae","Cerithium","Cerithium stercusmuscarum",70
 "T237V","Semibalanus cariosus (Pallas, 1788)","Arthropoda","Thecostraca","Balanomorpha","Balanidae","Semibalanus","Semibalanus cariosus",2669
 "T54N3","Tetraclita rubescens (Darwin, 1854)","Arthropoda","Thecostraca","Balanomorpha","Tetraclitidae","Tetraclita","Tetraclita rubescens",5605

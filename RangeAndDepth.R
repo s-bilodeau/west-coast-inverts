@@ -48,10 +48,10 @@ r <- crop(r, e)
 
 #create a contour line (vector) at elevation = 0 and plot
 coast <- isoline_terra(r, line=0)
-plot(r)
-plot(coast, add=TRUE)
+#plot(r)
+#plot(coast, add=TRUE)
 
-#convert coast line to sf format and interpolate points along it every 100 km
+#convert coast line to sf format and interpolate points along it every 100 km 
 csf <- st_as_sf(coast)
 csfs <- st_cast(csf, "LINESTRING") #NOTE: only the top row here is the line we actually want; the rest are small islands/fragments
 csfm <- st_as_sfc(csfs[1,])
@@ -59,7 +59,7 @@ csfm <- st_as_sfc(csfs[1,])
 #check length of coastline
 st_length(csfm) #5124388 m, so mapping points every 100km might make sense (giving ~51 pts total)
 
-#sample every 100km along the coast
+#sample every 100km along the coast (these will be our range boundary bins)
 #since our current CRS (EPSF 4326) uses unit degrees and we want to use meters, we will transform this to EPSF 3857 (still WGS 84)
 pts <- st_line_sample(st_transform(csfm, 3857), density=1/100000) #one per 100km or 100,000m
 
@@ -102,9 +102,6 @@ plot(ptsd, add=TRUE, lwd=2)
       
 #now, let's snap GBIF observations to the coastline vector, 
 #then measure the distance position (south to north) that each observation falls along that vector
-#and bin by 50km or 100km distances if needed for analysis (can likely just keep continuous values, 
-#but binning may help with breakpoints)
-#if we bin by 100km distances, then snapped positions should correspond to the points we generated above
 
 #convert coast vector into sf format
 v <- st_as_sf(csfm, st_crs=4326) 
@@ -149,52 +146,88 @@ all_points %>%
 saveRDS(closest_points, "snapped_points.RDS")
 
 #read in the RDS file of snapped points (if this is not your first time running this script)
-#snapped_points <- readRDS("snapped_points.RDS") #these points are stored in sfc POINT format
+#closest_points <- readRDS("snapped_points.RDS") #these points are stored in sfc POINT format
 
 #let's add these snapped points to the occurrence data
-occ_filtered$snap <- snapped_points
+occ_filtered$snap <- closest_points$closest_point
 
-#...and convert that column into separate x and y coordinates for better plotting/reference
-snapped_coords <- do.call(rbind, st_geometry(occ_filtered$snap)) %>% 
-  as_tibble() %>% setNames(c("latsnap","lonsnap")) #this uses code adapted from jmlondon and edzer, detailed here: https://github.com/r-spatial/sf/issues/231
+#also add distance of snap (for filtering out points far off the coast/inland)
+occ_filtered$snap_dist <- closest_points$distance
 
-occ_filtered <- bind_cols(occ_filtered, snapped_coords)
+#clean up environment (only necessary if memory is limited)
+#rm(closest_points, all_points)
 
 #plot snapped points over coastline vector to check (not all at once!)
-s <- st_as_sf(occ_filtered[1:50,53:54], coords=c("lonsnap", "latsnap"), crs=4326) #take the first 50 points
+s <- st_as_sf(occ_filtered[1:50,52], crs=4326) #take the first 50 points
 plot(r) #raster (full color shading)
 plot(coast, add=TRUE) #add coastine (elevation = 0 isobath)
 plot(v, add=TRUE, col="black", lwd=3) #add simplified along-coast vector (south to north) in bold
 points(s, col="red", lwd=3) #add some observations in red (now snapped to coast)
+#points(st_as_sf(occ_filtered[1:50,c("decimalLatitude", "decimalLongitude")], #original points
+                #coords=c("decimalLongitude", "decimalLatitude"), crs=4326), col="blue", lwd=3)
+
+#let's remove any observations with a snap distance >100km (100,000m)
+occ_filtered$snap_dist <- as.numeric(occ_filtered$snap_dist) #convert snap distance from units (m) to numeric
+occ_filtered <- occ_filtered[-which(occ_filtered$snap_dist>=100000),] #remove rows with distant snaps
 
 
 #now that we have our points snapped to the coastline, 
 #we will measure how far along that vector (south to north) each point falls
 
-### CODE BELOW IS STILL IN PROGRESS! ###
+#make sf versions of both snapped points and coastline vector with the same, m distance-based CRS
+line <- st_transform(csfm, 3857)
+csnap <- st_as_sfc(st_as_sf(occ_filtered[,"snap"], crs=4326)) #this line and the next can be run in chunks (e.g., rows 1:50000) to save memory on the next steps
+snaps <- st_transform(csnap, "EPSG:3857") #attempting to directly transform the sfc that is occ_filtered$snap results in empty geometries for some reason!
 
-#code below was adapted from https://stackoverflow.com/a/55906892
-#posted by Robert Hijmans, modified by community. See post 'Timeline' for change history
-#retrieved 2026-12-07, License - CC BY-SA 4.0
+#measure along the coastline vector to each point (do this once for each chunk if dividing work to same RAM)
+dist <- st_line_project(line, snaps, normalized=FALSE) #this is very memory-intensive; 500,000 rows of data requires 70-80 GB of RAM
 
-y <- as(occ_filtered$snap, "Spatial") #make snapped points a spatial vector
+#the below code is to assist in "chunking" the above operation to avoid too much active memory usage
+#saveRDS(dist, "dist1.RDS") #run this line once per chunk; each list of distances only eats ~4MB of storage once made
+#
+#dist9 <- readRDS("dist9.RDS") #4,000,001 : 4,484,964
+#dist8 <- readRDS("dist8.RDS") #3,500,001 : 4,000,000
+#dist7 <- readRDS("dist7.RDS") #3,000,001 : 3,500,000
+#dist6 <- readRDS("dist6.RDS") #2,500,001 : 3,000,000
+#dist5 <- readRDS("dist5.RDS") #2,000,001 : 2,500,000
+#dist4 <- readRDS("dist4.RDS") #1,500,001 : 2,000,000
+#dist3 <- readRDS("dist3.RDS") #1,000,001 : 1,500,000
+#dist2 <- readRDS("dist2.RDS") #500,001 : 1,000,000
+#dist1 <- readRDS("dist1.RDS") #1 : 500,000 (rows)
+#
+#dists <- c(dist1, dist2, dist3, dist4, dist5, dist6, dist7, dist8, dist9)
 
-#add two extra rows to y with the ends of the coastal vector
-ends <- vect(st_as_sf(data.frame(x=c(-127.66666999999998,-109.8927), y=c(22.1,48.3952)), coords=c("x", "y"), crs=4326))
-y <- rbind(y, ends)
+occ_filtered$dist_km <- dists/1000 #initial measurement produces distances in m, so we divide by 1000 to get km
 
-gy <- geom(y) #get the coordinates of the vector (this may be unnecessary for our example; compare if y and gy are the same to test)
+#the steps above take time and memory, so let's save the current version of the dataset
+saveRDS(occ_filtered, "occWithDistance.RDS")
 
-dist <- distance(gy[-nrow(gy), c("x", "y")], gy[-1, c("x", "y")], lonlat=TRUE) #get distance segments between points along y
-gg <- data.frame(g[, c('x','y')], seglength=c(dist, 0)) #create a dataframe of distance segments along y
-gg$lengthfromhere <- rev(cumsum(rev(gg[,"seglength"]))) #add a column for cumulative distance (i.e., distance from south to north)
+#read in save file to avoid running the above
+#occ_filtered <- readRDS("occWithDistance.RDS")
+
+#compare filtered, snapped data to the spp list in case any additional offshore/terrestrial species were excluded by location
+spp <- spp[spp$taxonKey %in% occ_filtered$taxonKey,] #removes an additional 50+ spp from the list
+
+#save a copy of the updated spp list
+write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
+
+#let's get the kernal density based on distance along the coast and scale each observation accordingly
+#with width=75, n should be the length of the coastline vector, divided by 75km
+#n <- (as.numeric(st_length(line))/75000)
+den <- density(occ_filtered$dist_km, width=75) #we are using width of 75km after Pappalardo et al. 
 
 
-#drop our endpoints (should be distances of zero and length of coast), then add distances from gg to the occurrences data
-occ_filtered$dist <- gg[-c(1, nrow(gg)),??]
+occ_filtered$denwt <- 1/#divide each occurrence by the density of occurrences at that location
+
+#using the number of species-specific observations (occurrences) and the total occurrences at this point, we will weight each species and filter out range extremes
+
+spp$wt <- spp$count/(nrow(occ_filtered)/as.numeric(st_length(line))) #add a column for weighting each species
+#calculate 1.5% of the weighted occurrences for each species (this number of occurrences will be shaved off the range ends)
+#for each species, order occurrences by alongshore distance (dist_km), then remove the n lowest and highest rows, where n is wt1.5
 
 
-############# Code Below is for getting depth and range values for all remaining species and is currently incomplete ############
+
+############ Code Below is for getting depth and range values for all remaining species and is currently incomplete ############
 #
 ####summarize observations by species, recording the min, max, and median depth for each species (by both measurement systems) and the number of observations###
 #  
