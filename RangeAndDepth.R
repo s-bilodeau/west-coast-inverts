@@ -2,7 +2,7 @@
 rm (list=ls())
 
 #set working directory
-setwd()
+setwd("")
 
 #load packages
 library(tidyverse)
@@ -209,74 +209,143 @@ saveRDS(occ_filtered, "occWithDistance.RDS")
 spp <- spp[spp$taxonKey %in% occ_filtered$taxonKey,] #removes an additional 50+ spp from the list
 
 #save a copy of the updated spp list
-write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
+#write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
 
-#let's get the kernal density based on distance along the coast and scale each observation accordingly
-#with width=75, n should be the length of the coastline vector, divided by 75km
-#n <- (as.numeric(st_length(line))/75000)
-den <- density(occ_filtered$dist_km, width=75) #we are using width of 75km after Pappalardo et al. 
+#let's get the kernel density based on distance along the coast and scale each observation accordingly
+coast_length <- as.numeric(st_length(line))/1000 #create a coastline length value we can reference
+den <- density(occ_filtered$dist_km, width=75, from=0, to=coast_length) #we are using width of 75km after Pappalardo et al.;
+#we will keep the default n=512 for now
+plot(den) #visualize density (most sampling appears to happen in the middle of our study region)
 
+#for each observation, get the corresponding kernel density estimation for the closest x (distance along the coast)
+#we are using a solution from https://stackoverflow.com/a/43472391
+#posted by asachet, modified by community. See post 'Timeline' for change history
+#retrieved 2026-12-08, License - CC BY-SA 3.0
+cuts <- c(-Inf, den$x[-1]-diff(den$x)/2, Inf) #make a list of breakpoints between the elements of den
+occ_filtered$kde <- cut(occ_filtered$dist_km, breaks=cuts, labels=den$x) #bin distance along the coast into the intervals from den
+occ_filtered$denwt <- 1/as.numeric(as.character(occ_filtered$kde)) #divide each occurrence by the density of occurrences at that (approximate) location
 
-occ_filtered$denwt <- 1/#divide each occurrence by the density of occurrences at that location
-
-#using the number of species-specific observations (occurrences) and the total occurrences at this point, we will weight each species and filter out range extremes
-
-spp$wt <- spp$count/(nrow(occ_filtered)/as.numeric(st_length(line))) #add a column for weighting each species
 #calculate 1.5% of the weighted occurrences for each species (this number of occurrences will be shaved off the range ends)
 #for each species, order occurrences by alongshore distance (dist_km), then remove the n lowest and highest rows, where n is wt1.5
+#occ_dist <- occ_filtered[order(occ_filtered$dist_km, decreasing=FALSE),] #create a copy of the occurrence data sorted by distance
+
+#we are going to skip the above step for now and focus on getting our range edges worked out,
+#then return to tweak those edges as needed
+
+#group by species and summarize count, adjusted count (from the denwt column), min/max/median depth, and min/max/median range distance
+summary <- occ_filtered %>%
+  group_by(taxonKey, scientificName, phylum, class) %>%
+  summarize(depth_min = min(depth),
+            depth_med = median(depth),
+            depth_max = max(depth),
+            dist_min = min(dist_km),
+            dist_med = median(dist_km),
+            dist_max = max(dist_km),
+            obs_wt = sum(denwt),
+            obs=n()
+            )
+
+#double-check any spp with a negative min depth (there should not be many at this stage!)
+summary[which(summary$depth_min<0),]
+
+#drop spp for which all depths are above sea level and further update the spp list
+spp <- spp[-which(spp$taxonKey=="328BK"),] #removes one additional spp
+write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
+
+#smooth upper and lower range edges and plot together (we will use the same kernel width (75km) from our kde before)
+upper <- density(summary$dist_max, width=75, from=0, to=coast_length) 
+lower <- density(summary$dist_min, width=75, from=0, to=coast_length) 
 
 
 
-############ Code Below is for getting depth and range values for all remaining species and is currently incomplete ############
-#
-####summarize observations by species, recording the min, max, and median depth for each species (by both measurement systems) and the number of observations###
-#  
-##(we will eventually also want north/south boundaries, but not until we further constrain our area of interest)
-##NOTE: there are many rows where individualCount is a value <1, so we won't attempt to quantify observed individuals this way 
-#  
-##summarize with max depths
-#spp <- occ_short[,c(5,6,13,28,34,51)] %>% #phylum, class, scientificName, individualCount, depth, taxonKey, ETOPO2022NEPacificIceSurfaceArcMinute (AKA depth from bathymetry)
-#  group_by(taxonKey, scientificName, phylum, class) %>%
-#  summarize(
-#    across(matches("depth|ETOPO2022NEPacificIceSurfaceArcMinute"), max, na.rm=T),
-#    obs=n()
-#  )
-##summarize with min depths
-#sppmin <- occ_short[,c(5,6,13,28,34,51)] %>% #phylum, class, scientificName, depth, taxonKey, ETOPO2022NEPacificIceSurfaceArcMinute (AKA depth from bathymetry)
-#  group_by(taxonKey, scientificName, phylum, class) %>%
-#  summarize(
-#    across(matches("depth|ETOPO2022NEPacificIceSurfaceArcMinute"), min, na.rm=T),
-#    obs=n()
-#  )
-##summarize with median depths
-#sppmed <- occ_short[,c(5,6,13,28,34,51)] %>% #phylum, class, scientificName, depth, taxonKey, ETOPO2022NEPacificIceSurfaceArcMinute (AKA depth from bathymetry)
-#  group_by(taxonKey, scientificName, phylum, class) %>%
-#  summarize(
-#    across(matches("depth|ETOPO2022NEPacificIceSurfaceArcMinute"), median, na.rm=T),
-#    obs=n()
-#  )
-##rename columns and join max and min depth summaries
-#names(spp) <- c("taxonKey",  "scientificName", "phylum", "class", "GBIF_depth_max", "ETOPO_depth_max", "Observations")
-#names(sppmin) <- c("taxonKey",  "scientificName", "phylum", "class", "GBIF_depth_min", "ETOPO_depth_min", "Observations")
-#names(sppmed) <- c("taxonKey",  "scientificName", "phylum", "class", "GBIF_depth_med", "ETOPO_depth_med", "Observations")
-#spp <- left_join(spp, sppmin)
-#spp <- left_join(spp, sppmed)
-#
-#
-#
-##our summarize function may have re-introduced some Inf values, despite filtering for them earlier, so let's remove those!
-#spp25$GBIF_depth_min[is.infinite(spp25$GBIF_depth_min)] <- NA 
-#spp25$GBIF_depth_med[is.infinite(spp25$GBIF_depth_med)] <- NA    
-#spp25$GBIF_depth_max[is.infinite(spp25$GBIF_depth_max)] <- NA    
-#
-#
-#hist(spp25$GBIF_depth_med) #most remaining species have a median depth of 500m or less
-#shallow <- spp25[which(spp25$GBIF_depth_med<50),] 
-#hist(shallow$GBIF_depth_med) #while many shallower spp have median depth <20m, 
-##there is no clear bimodal distribution like Pappalardo et al. describe in their data
+#get coordinates for points at given distances along the coastline
+cp <- st_line_interpolate(line, dist=c(0,1000000,2000000,3000000,4000000,5000000,6000000), normalized=FALSE) #distances in m, not km
 
+#extract latitude from each point in the list
+cp4326 <- st_transform(cp, crs=4326) #transform coordinates from crs 3857 back to crs 4326
+cplat <- round(st_coordinates(cp4326)[,2],1) #get just latitude from transformed points (and round)
 
+  #we can plot these to check that the crs and spacing are correct
+  #plot(r)
+  #plot(coast, add=TRUE)
+  #points(cp4326, col="red")
 
+  #to get/check coordinates for additional distances, use:
+  #st_transform(st_line_interpolate(line, dist=), crs=4326) #remember, distance is in m
 
-
+#plot range edges with labeling
+plot(upper, col="red", lwd=2, 
+     main="Upper (Red) and Lower (Blue) Range Boundaries",
+     xlab="Latitude (from distance along coast)",
+     ylab="Species Density",
+     xaxt="n" #suppress axis labels"
+     )
+lines(lower, col="blue", lwd=2) #add lower bounds
+axis(1, at=c(0,1000,2000,3000,4000,5000,6000), labels=cplat) #add manual x-axis labels with (approximate) latitude, calculated above
+arrows(x0 =6000,
+       y0 =0.0024,
+       x1 =6000, 
+       y1 =0.001,
+       angle=15) #add Chelhalis River
+text(x =6000, y =0.0026, labels="Chehalis River")
+arrows(x0 =5210,
+       y0 =0.0032,
+       x1 =5210, 
+       y1 =0.0007,
+       angle=15) #add Alsea River
+text(x =5210, y =0.0034, labels="Alsea River")
+arrows(x0 =5030,
+       y0 =0.0042,
+       x1 =5030, 
+       y1 =0.001,
+       angle=15) #add Coos River
+text(x =5030, y =0.0044, labels="Coos River (Cape Arago)")
+arrows(x0 =4100,
+       y0 =0.0033,
+       x1 =4100, 
+       y1 =0.0012,
+       angle=15) #add Point Reyes
+text(x =4100, y =0.0035, labels="Point Reyes")
+arrows(x0 =3520,
+       y0 =0.0028,
+       x1 =3520, 
+       y1 =0.001,
+       angle=15) #add Monterey
+text(x =3520, y =0.0030, labels="Monterey Bay")
+arrows(x0 =2975,
+       y0 =0.0043,
+       x1 =2975, 
+       y1 =0.0005,
+       angle=15, lwd=2) #add Point Conception
+text(x =2950, y =0.0045, labels="Point Conception", lwd=2)
+arrows(x0 =2700,
+       y0 =0.0049,
+       x1 =2700, 
+       y1 =0.0006,
+       angle=15) #add Channel Islands
+text(x = 2700, y =0.0051, labels="Channel Islands")
+arrows(x0 =2550,
+       y0 =0.0038,
+       x1 =2550, 
+       y1 =0.0025,
+       angle=15) #add San Diego
+text(x = 2550, y =0.004, labels="San Diego")
+arrows(x0 =2350,
+       y0 =0.003,
+       x1 =2350, 
+       y1 =0.001,
+       angle=15) #add Cabo Banda
+text(x =2350, y =0.0032, labels="Cabo Banda")
+arrows(x0 =1355,
+       y0 =0.0022,
+       x1 =1355, 
+       y1 =0.0012,
+       angle=15) #add Punta Eugenia
+text(x =1355, y =0.0024, labels="Punta Eugenia")
+arrows(x0 =325,
+       y0 =0.0032,
+       x1 =325, 
+       y1 =0.0008,
+       angle=15) #add Magdalena
+text(x =325, y =0.0034, labels="Magdalena")
 

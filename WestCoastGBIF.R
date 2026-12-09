@@ -150,6 +150,8 @@ spp25 <- occ_25_filtered[,c("phylum", "class", "order", "family", "genus", "spec
       summarize(
         obs=n()
       )
+
+
 #write.csv(spp25, "AllWestCoastSppSummarized.csv", row.names=FALSE)
 
 
