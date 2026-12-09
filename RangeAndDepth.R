@@ -2,7 +2,7 @@
 rm (list=ls())
 
 #set working directory
-setwd("")
+setwd()
 
 #load packages
 library(tidyverse)
@@ -143,7 +143,7 @@ all_points %>%
 #  geom_sf(data = closest_points$closest_point, shape = 1, col = 'blue') #snapped points
       
 #save snapped points as an RDS file to avoid hours of re-running this
-saveRDS(closest_points, "snapped_points.RDS")
+#saveRDS(closest_points, "snapped_points.RDS")
 
 #read in the RDS file of snapped points (if this is not your first time running this script)
 #closest_points <- readRDS("snapped_points.RDS") #these points are stored in sfc POINT format
@@ -200,7 +200,7 @@ dist <- st_line_project(line, snaps, normalized=FALSE) #this is very memory-inte
 occ_filtered$dist_km <- dists/1000 #initial measurement produces distances in m, so we divide by 1000 to get km
 
 #the steps above take time and memory, so let's save the current version of the dataset
-saveRDS(occ_filtered, "occWithDistance.RDS")
+#saveRDS(occ_filtered, "occWithDistance.RDS")
 
 #read in save file to avoid running the above
 #occ_filtered <- readRDS("occWithDistance.RDS")
@@ -250,13 +250,11 @@ summary[which(summary$depth_min<0),]
 
 #drop spp for which all depths are above sea level and further update the spp list
 spp <- spp[-which(spp$taxonKey=="328BK"),] #removes one additional spp
-write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
+#write.csv(spp, "AllWestCoastSppSummarized.csv", row.names=FALSE)
 
-#smooth upper and lower range edges and plot together (we will use the same kernel width (75km) from our kde before)
+#smooth upper and lower range edges (we will use the same kernel width (75km) from our kde before)
 upper <- density(summary$dist_max, width=75, from=0, to=coast_length) 
 lower <- density(summary$dist_min, width=75, from=0, to=coast_length) 
-
-
 
 #get coordinates for points at given distances along the coastline
 cp <- st_line_interpolate(line, dist=c(0,1000000,2000000,3000000,4000000,5000000,6000000), normalized=FALSE) #distances in m, not km
@@ -274,78 +272,92 @@ cplat <- round(st_coordinates(cp4326)[,2],1) #get just latitude from transformed
   #st_transform(st_line_interpolate(line, dist=), crs=4326) #remember, distance is in m
 
 #plot range edges with labeling
-plot(upper, col="red", lwd=2, 
-     main="Upper (Red) and Lower (Blue) Range Boundaries",
-     xlab="Latitude (from distance along coast)",
-     ylab="Species Density",
-     xaxt="n" #suppress axis labels"
-     )
-lines(lower, col="blue", lwd=2) #add lower bounds
-axis(1, at=c(0,1000,2000,3000,4000,5000,6000), labels=cplat) #add manual x-axis labels with (approximate) latitude, calculated above
-arrows(x0 =6000,
-       y0 =0.0024,
-       x1 =6000, 
-       y1 =0.001,
-       angle=15) #add Chelhalis River
-text(x =6000, y =0.0026, labels="Chehalis River")
-arrows(x0 =5210,
-       y0 =0.0032,
-       x1 =5210, 
-       y1 =0.0007,
-       angle=15) #add Alsea River
-text(x =5210, y =0.0034, labels="Alsea River")
-arrows(x0 =5030,
-       y0 =0.0042,
-       x1 =5030, 
-       y1 =0.001,
-       angle=15) #add Coos River
-text(x =5030, y =0.0044, labels="Coos River (Cape Arago)")
-arrows(x0 =4100,
-       y0 =0.0033,
-       x1 =4100, 
-       y1 =0.0012,
-       angle=15) #add Point Reyes
-text(x =4100, y =0.0035, labels="Point Reyes")
-arrows(x0 =3520,
-       y0 =0.0028,
-       x1 =3520, 
-       y1 =0.001,
-       angle=15) #add Monterey
-text(x =3520, y =0.0030, labels="Monterey Bay")
-arrows(x0 =2975,
-       y0 =0.0043,
-       x1 =2975, 
-       y1 =0.0005,
-       angle=15, lwd=2) #add Point Conception
-text(x =2950, y =0.0045, labels="Point Conception", lwd=2)
-arrows(x0 =2700,
-       y0 =0.0049,
-       x1 =2700, 
-       y1 =0.0006,
-       angle=15) #add Channel Islands
-text(x = 2700, y =0.0051, labels="Channel Islands")
-arrows(x0 =2550,
-       y0 =0.0038,
-       x1 =2550, 
-       y1 =0.0025,
-       angle=15) #add San Diego
-text(x = 2550, y =0.004, labels="San Diego")
-arrows(x0 =2350,
-       y0 =0.003,
-       x1 =2350, 
-       y1 =0.001,
-       angle=15) #add Cabo Banda
-text(x =2350, y =0.0032, labels="Cabo Banda")
-arrows(x0 =1355,
-       y0 =0.0022,
-       x1 =1355, 
-       y1 =0.0012,
-       angle=15) #add Punta Eugenia
-text(x =1355, y =0.0024, labels="Punta Eugenia")
-arrows(x0 =325,
-       y0 =0.0032,
-       x1 =325, 
-       y1 =0.0008,
-       angle=15) #add Magdalena
-text(x =325, y =0.0034, labels="Magdalena")
+      plot(upper, col="red", lwd=2, 
+           main="Upper (Red) and Lower (Blue) Range Boundaries",
+           xlab="Latitude (from distance along coast)",
+           ylab="Species Density",
+           xaxt="n" #suppress axis labels"
+           )
+      lines(lower, col="blue", lwd=2) #add lower bounds
+      axis(1, at=c(0,1000,2000,3000,4000,5000,6000), labels=cplat) #add manual x-axis labels with (approximate) latitude, calculated above
+      arrows(x0 =6000,
+             y0 =0.0024,
+             x1 =6000, 
+             y1 =0.001,
+             angle=15) #add Chelhalis River
+      text(x =6000, y =0.0026, labels="Chehalis River")
+      arrows(x0 =5210,
+             y0 =0.0032,
+             x1 =5210, 
+             y1 =0.0007,
+             angle=15) #add Alsea River
+      text(x =5210, y =0.0034, labels="Alsea River")
+      arrows(x0 =5030,
+             y0 =0.0042,
+             x1 =5030, 
+             y1 =0.001,
+             angle=15) #add Coos River
+      text(x =5030, y =0.0044, labels="Coos River (Cape Arago)")
+      arrows(x0 =4100,
+             y0 =0.0033,
+             x1 =4100, 
+             y1 =0.0012,
+             angle=15) #add Point Reyes
+      text(x =4100, y =0.0035, labels="Point Reyes")
+      arrows(x0 =3520,
+             y0 =0.0028,
+             x1 =3520, 
+             y1 =0.001,
+             angle=15) #add Monterey
+      text(x =3520, y =0.0030, labels="Monterey Bay")
+      arrows(x0 =2975,
+             y0 =0.0043,
+             x1 =2975, 
+             y1 =0.0005,
+             angle=15, lwd=2) #add Point Conception
+      text(x =2950, y =0.0045, labels="Point Conception", lwd=2)
+      arrows(x0 =2700,
+             y0 =0.0049,
+             x1 =2700, 
+             y1 =0.0006,
+             angle=15) #add Channel Islands
+      text(x = 2700, y =0.0051, labels="Channel Islands")
+      arrows(x0 =2550,
+             y0 =0.0038,
+             x1 =2550, 
+             y1 =0.0025,
+             angle=15) #add San Diego
+      text(x = 2550, y =0.004, labels="San Diego")
+      arrows(x0 =2350,
+             y0 =0.003,
+             x1 =2350, 
+             y1 =0.001,
+             angle=15) #add Cabo Banda
+      text(x =2350, y =0.0032, labels="Cabo Banda")
+      arrows(x0 =1355,
+             y0 =0.0022,
+             x1 =1355, 
+             y1 =0.0012,
+             angle=15) #add Punta Eugenia
+      text(x =1355, y =0.0024, labels="Punta Eugenia")
+      arrows(x0 =325,
+             y0 =0.0032,
+             x1 =325, 
+             y1 =0.0008,
+             angle=15) #add Magdalena
+      text(x =325, y =0.0034, labels="Magdalena")
+      
+      
+#plot species by phylum
+      plotdat <- summary %>%
+        group_by(phylum) %>%
+        summarize(obs=n()) #count unique species by phylum 
+      plotdat <- plotdat[order(plotdat$obs, decreasing=TRUE),] #order by frequency
+      plotdat <- rbind(plotdat, c("Others", sum(plotdat[9:21,2]))) #pool those with <50 spp
+      plotdat <- plotdat[-c(9:21),] 
+      
+      barplot(height=as.numeric(plotdat$obs), names.arg=plotdat$phylum, col="black", border=NA, space=0.05,
+              xlab="Phylum", ylab="Total Species", ylim=c(0,1350), cex.lab=1.5)
+      
 
+      
